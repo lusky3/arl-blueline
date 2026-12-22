@@ -8,6 +8,10 @@ as the release notes.
 
 ## [Unreleased]
 
+### Fixed
+- The link in WooCommerce's "Coming soon" banner (seen by shop managers) is underlined again, so it no longer relies on
+  colour alone to stand out from the sentence around it.
+
 ## [1.2.1]
 
 Ships with blueline-core plugin 0.2.1. Everything in 1.2.0 applies; read its upgrade notes too.
