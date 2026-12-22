@@ -116,6 +116,17 @@
 	text-decoration-thickness: 2px;
 }
 
+/*
+ * WooCommerce's "Coming soon" banner (shown to shop managers only) strips
+ * the underline from its in-sentence link, leaving colour as the only cue:
+ * 2.77:1 against the banner text (axe link-in-text-block). Restore it. The
+ * id outranks core's `#coming-soon-footer-banner a`.
+ */
+/* stylelint-disable-next-line selector-id-pattern -- WooCommerce's own id. */
+#coming-soon-footer-banner .coming-soon-footer-banner__content a {
+	text-decoration: underline;
+}
+
 /* Only a notice carrying a button needs flex, to push the button to the end. */
 .woocommerce-message:has(> .button),
 .woocommerce-error:has(> .button),
